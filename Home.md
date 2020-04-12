@@ -1,3 +1,7 @@
+# Reference:
+* [Scrimba Tutorial](https://scrimba.com/g/gportfolio)
+* Adobe XD: [Project Demo](https://xd.adobe.com/spec/6ebfeb86-6eeb-4b69-77dc-ecf4c4506bcc-188e/screen/530dc661-57b9-43cc-a9c6-e3113aaaec9e/Layout)
+
 # SASS
 * [Using a Mixin to Take the Math out of Responsive Font Sizes
 ](https://css-tricks.com/using-a-mixin-to-take-the-math-out-of-responsive-font-sizes/#article-header-id-2)
