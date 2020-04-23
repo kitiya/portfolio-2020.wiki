@@ -20,6 +20,7 @@
 * Front-end mentor [portfolio project](https://www.frontendmentor.io/challenges/minimalist-portfolio-website-LMy-ZRyiE)
 * [Valleyease (Tree)](https://www.valleyease.me/2019/02/07/create-top-100-documentaries-site-with-react-hooks-and-material-ui/)
 * [Harry Thrall](https://www.harry-thrall.com/#)
+* [Confidenceiskey](https://github.com/Confidenceiskey?tab=repositories)
 
 # Icons
 * [icon8.com](https://icons8.com/icon/pack/logos/color)
