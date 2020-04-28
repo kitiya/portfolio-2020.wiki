@@ -21,6 +21,8 @@
 * [Valleyease (Tree)](https://www.valleyease.me/2019/02/07/create-top-100-documentaries-site-with-react-hooks-and-material-ui/)
 * [Harry Thrall](https://www.harry-thrall.com/#)
 * [Confidenceiskey](https://github.com/Confidenceiskey?tab=repositories)
+* [Ko Tech from Kenya](https://ko-technologies.netlify.app/)
+* [Mayank](https://mayank-aggarwal.herokuapp.com/#home)
 
 # Icons
 * [icon8.com](https://icons8.com/icon/pack/logos/color)
