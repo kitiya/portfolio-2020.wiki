@@ -23,6 +23,8 @@
 * [Confidenceiskey](https://github.com/Confidenceiskey?tab=repositories)
 * [Ko Tech from Kenya](https://ko-technologies.netlify.app/)
 * [Mayank](https://mayank-aggarwal.herokuapp.com/#home)
+* [Jordan: D3 Heatmap](https://jordanstanway.com/#projects)
+* [Yarosky: Project description](http://yarocruz.surge.sh/)
 
 # Icons
 * [icon8.com](https://icons8.com/icon/pack/logos/color)
