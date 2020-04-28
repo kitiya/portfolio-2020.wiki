@@ -21,6 +21,7 @@
 * [caferati: Project Description](https://caferati.me/)
 * Front-end mentor [portfolio project](https://www.frontendmentor.io/challenges/minimalist-portfolio-website-LMy-ZRyiE)
 * [Valleyease (Tree)](https://www.valleyease.me/2019/02/07/create-top-100-documentaries-site-with-react-hooks-and-material-ui/)
+* [10 awesome portfolios](https://codeburst.io/10-awesome-web-developer-portfolios-d266b32e6154)
 
 
 #### ZTM Portfolio
